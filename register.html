@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register - Sammy's Poultry Farm</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+
+    <h1>Create Your Account</h1>
+
+    <div class="auth-box">
+
+        <input 
+        type="email" 
+        id="email" 
+        placeholder="Enter your email">
+
+
+        <input 
+        type="password" 
+        id="password" 
+        placeholder="Create password">
+
+
+        <button id="registerBtn">
+            Register
+        </button>
+
+
+        <p>
+            Already have an account?
+            <a href="login.html">
+                Login
+            </a>
+        </p>
+
+    </div>
+
+
+<script type="module">
+
+import { signup } from "./JS/auth.js";
+
+
+const registerBtn = document.getElementById("registerBtn");
+
+
+registerBtn.addEventListener("click", ()=>{
+
+    const email = document.getElementById("email").value;
+
+    const password = document.getElementById("password").value;
+
+
+    signup(email, password);
+
+});
+
+</script>
+
+
+</body>
+</html>
